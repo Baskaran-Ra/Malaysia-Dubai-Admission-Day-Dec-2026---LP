@@ -77,7 +77,7 @@ export default function ThankYou() {
           {/* Image */}
           <div className="animate-[fadeUp_.9s_ease-out_.15s_both]">
             <Image
-              src={asset("/thank-you.webp")}
+              src={asset("/thank-you.png")}
               alt="Smiling student holding books, ready to study abroad"
               width={1716}
               height={1178}

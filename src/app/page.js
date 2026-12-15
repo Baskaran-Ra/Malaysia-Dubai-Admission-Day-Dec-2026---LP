@@ -1,34 +1,31 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import UniMarquee from "@/components/UniMarquee";
+import StatsSection from "@/components/StatsSection";
 import WhyChoose from "@/components/WhyChoose";
-import Destinations from "@/components/Destinations";
 import Process from "@/components/Process";
+import InstitutionsSection from "@/components/InstitutionsSection";
 import Testimonials from "@/components/Testimonials";
 import Footer from "@/components/Footer";
-import LifeChanging from "@/components/LifeChanging";
+import Popular from "@/components/Popular";
 import Audience from "@/components/Audience";
 import LimitedSeats from "@/components/LimitedSeats";
-import RegisterModalProvider from "@/components/RegisterModal";
 import ScrollTop from "@/components/ScrollTop";
 
 export default function Home() {
   return (
-    <RegisterModalProvider>
-      <Header />
+    <>      <Header />
       <main>
-        <Hero />
-        <UniMarquee />
-        <WhyChoose />
-        <Destinations />
-        <Process />
-        <LifeChanging />
+        <Hero />        
+        <WhyChoose />        
+        <Process />                
+        <Popular />
         <Audience />
         <LimitedSeats />
         <Testimonials />
       </main>
       <Footer />
       <ScrollTop />
-    </RegisterModalProvider>
+      </>
+    
   );
 }

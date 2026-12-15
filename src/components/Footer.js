@@ -7,13 +7,13 @@ import Reveal from "./Reveal";
 const stats = [
   { to: 22000, suffix: "+", label: ["Students", "Assisted"] },
   { to: 550, suffix: "+", label: ["Institutions across", "11 Countries"] },
-  { to: 19, suffix: "+", label: ["Years of", "Experience"] },
-  { to: 17, suffix: "", label: ["Offices across", "the Globe"] },
+  { to:20, suffix: "+", label: ["Years of", "Experience"] },
+  { to: 18, suffix: "", label: ["Offices across", "the Globe"] },
 ];
 
 const legal = [
-  { href: "https://pfecglobal.com.bd/terms-of-use/", label: "Terms & Conditions" },
-  { href: "https://pfecglobal.com.bd/privacy-policy/", label: "Privacy Policy" },
+  { href: "https://pfecglobal.in/terms-of-use/", label: "Terms & Conditions" },
+  { href: "https://pfecglobal.in/privacy-policy/", label: "Privacy Policy" },
 ];
 
 export default function Footer() {

@@ -36,7 +36,7 @@ export default function LimitedSeats() {
         <p className="mt-3 text-sm leading-relaxed text-ink/80 sm:text-[15px]">
           This is your best chance to apply for upcoming intakes before deadlines close.
           <br className="hidden sm:block" /> By applying with our assistance, you will get faster acceptances and up to
-          100% scholarship!
+       100% scholarship!
         </p>
         <CtaButton size="md" className="mt-6">
           Get Started for Free

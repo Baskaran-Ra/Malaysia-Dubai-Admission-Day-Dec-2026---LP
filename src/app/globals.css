@@ -127,3 +127,327 @@ body {
   mix-blend-mode: screen;
   mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
 }
+
+/* =====================================
+   PFEC GLOBAL ANIMATED HERO
+===================================== */
+
+.pfec-hero {
+  background: #0b075d;
+  isolation: isolate;
+}
+
+/* =====================================
+   HEADING ANIMATION
+===================================== */
+
+.pfec-hero-line {
+  display: block;
+  opacity: 0;
+  transform: translateY(35px);
+  animation: pfecFadeUp 0.9s ease-out forwards;
+  animation-delay: 0.1s;
+}
+
+.pfec-line-2 {
+  animation-delay: 0.25s;
+}
+
+.pfec-line-3 {
+  animation-delay: 0.4s;
+}
+
+/* =====================================
+   RIGHT TEXT ANIMATION
+===================================== */
+
+.pfec-hero-copy {
+  opacity: 0;
+  transform: translateY(25px);
+  animation: pfecFadeUp 0.9s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+/* =====================================
+   BACKGROUND GLOW
+===================================== */
+
+.pfec-hero-glow {
+  animation: pfecGlowPulse 7s ease-in-out infinite alternate;
+}
+
+/* =====================================
+   MOVING STRIPES
+===================================== */
+
+.pfec-stripe-pattern {
+  background: repeating-linear-gradient(
+    108deg,
+    #100c95 0px,
+    #100c95 45px,
+    #a9a7d6 45px,
+    #a9a7d6 95px,
+    #d4d3ed 95px,
+    #d4d3ed 145px,
+    #07044c 145px,
+    #07044c 175px
+  );
+}
+
+.pfec-stripes-track {
+  animation: pfecMoveStripes 22s linear infinite;
+}
+
+/* =====================================
+   LANDMARKS
+===================================== */
+
+.pfec-landmarks-rise {
+  opacity: 0;
+  transform: translateY(90px);
+  animation: pfecLandmarksEnter 1.35s ease-out forwards;
+  animation-delay: 0.35s;
+}
+
+.pfec-landmarks-float {
+  animation: pfecLandmarkFloat 9s ease-in-out infinite;
+  animation-delay: 1.7s;
+}
+
+/* =====================================
+   GRADUATE GIRL
+===================================== */
+
+.pfec-graduate-rise {
+  opacity: 0;
+  transform: translate(-50%, 90px) scale(0.92);
+  animation: pfecGraduateEnter 1.3s
+    cubic-bezier(0.18, 0.8, 0.2, 1) forwards;
+  animation-delay: 0.75s;
+}
+
+.pfec-graduate-float {
+  transform-origin: bottom center;
+  animation: pfecGraduateFloat 4.5s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+/* =====================================
+   GLOBE
+===================================== */
+
+.pfec-globe-rise {
+  opacity: 0;
+  transform: translate(-50%, 90px);
+  animation: pfecGlobeEnter 1.5s ease-out forwards;
+  animation-delay: 0.9s;
+}
+
+.pfec-globe-float {
+  animation: pfecGlobeFloat 8s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+/* =====================================
+   KEYFRAMES
+===================================== */
+
+@keyframes pfecFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pfecLandmarksEnter {
+  from {
+    opacity: 0;
+    transform: translateY(90px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pfecGraduateEnter {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 90px) scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@keyframes pfecGlobeEnter {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 90px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes pfecGraduateFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+
+  50% {
+    transform: translateY(-13px) rotate(1deg);
+  }
+}
+
+@keyframes pfecLandmarkFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes pfecGlobeFloat {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-8px) scale(1.015);
+  }
+}
+
+@keyframes pfecMoveStripes {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pfecGlowPulse {
+  0% {
+    opacity: 0.6;
+    transform: translateX(-50%) scale(1);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.2);
+  }
+}
+
+/* =====================================
+   MOBILE OPTIMIZATION
+===================================== */
+
+@media (max-width: 640px) {
+  .pfec-hero-line {
+    line-height: 1.08;
+  }
+
+  .pfec-stripe-pattern {
+    background-size: 320px 100%;
+  }
+
+  .pfec-graduate-float {
+    animation-duration: 5s;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION SUPPORT
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pfec-hero-line,
+  .pfec-hero-copy,
+  .pfec-landmarks-rise {
+    opacity: 1 !important;
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .pfec-graduate-rise,
+  .pfec-globe-rise {
+    opacity: 1 !important;
+    animation: none !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .pfec-graduate-float,
+  .pfec-landmarks-float,
+  .pfec-globe-float,
+  .pfec-hero-glow,
+  .pfec-stripes-track {
+    animation: none !important;
+  }
+}
+ @keyframes heroFadeUp {
+          from {
+            opacity: 0;
+            transform: translateY(35px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes stripeScroll {
+          from {
+            transform: translateX(0);
+          }
+          to {
+            transform: translateX(-50%);
+          }
+        }
+
+        @keyframes heroImageEnter {
+          from {
+            opacity: 0;
+            transform: translateY(85px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+        @keyframes heroImageFloat {
+          0%, 100% {
+            transform: translateY(0);
+          }
+          50% {
+            transform: translateY(-12px);
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .motion-safe\\:animate-\\[heroFadeUp_900ms_ease-out_both\\],
+          .motion-safe\\:animate-\\[heroFadeUp_900ms_ease-out_200ms_both\\],
+          .motion-safe\\:animate-\\[heroImageEnter_1200ms_ease-out_both\\],
+          .motion-safe\\:animate-\\[heroImageFloat_6s_ease-in-out_infinite\\],
+          .motion-safe\\:animate-\\[stripeScroll_20s_linear_infinite\\] {
+            animation: none !important;
+          }
+        }
